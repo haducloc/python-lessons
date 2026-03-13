@@ -43,3 +43,5 @@ print_generation_name(loc_yob)
 
 luke_yob = 2017
 print_generation_name(luke_yob)
+
+# Question1: Is this solution is good or bad, compare to generation_age1.py?
