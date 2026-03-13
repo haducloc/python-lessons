@@ -43,5 +43,3 @@ luke_yob = 2017
 luke_gen_name = get_generation_name(luke_yob)
 
 print(f"Generation name of YoB {luke_yob} is {luke_gen_name}")
-
-# Question1: Is this solution is good or bad, compare to generation_age1.py?
